@@ -1,0 +1,9 @@
+.Fundo {
+  background: radial-gradient(circle, #23a6d5, #23d5ab); 
+}
+ .stroke{
+    font-size: 40px;
+    color: rgb(19, 2, 2); 
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+  }
